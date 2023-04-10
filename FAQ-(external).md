@@ -1,0 +1,1 @@
+The FAQ can be found on the [official website](https://celestenet.0x0a.de/faq).
