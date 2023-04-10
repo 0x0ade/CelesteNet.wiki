@@ -1,0 +1,1 @@
+The CelesteNet rules can be found on the [official website](https://celestenet.0x0a.de/rules).
