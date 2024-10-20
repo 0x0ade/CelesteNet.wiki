@@ -1,1 +1,1 @@
-Adding this as a TODO, we still gotta write this. Check the [FAQ](https://celestenet.0x0a.de/faq) maybe.
+Adding this as a TODO, we still gotta write this. Check the [FAQ](https://celestenet.0x0a.de/faq).
