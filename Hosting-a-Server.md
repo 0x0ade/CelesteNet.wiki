@@ -1,7 +1,7 @@
 ## Prerequisites 📓 
 <a name="prerequisites"></a>
 
-To **run** the server, you will need the .NET runtime 7.0 (included if you get the 7.0 SDK) on your machine.
+To **run** the server, you will need the .NET runtime 7.0 on your machine.
 
 (Optionally) To **build** the server, you will  .NET 7.0 **SDK** or newer, and the .NET runtime 7.0 on your machine.
 
