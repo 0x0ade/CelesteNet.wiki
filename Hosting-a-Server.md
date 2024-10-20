@@ -53,6 +53,7 @@ Continue in section [Connecting to server](#connecting-to-server), or [Troublesh
 
 #### Option B:
 Open your favorite terminal program / shell (e.g. Git Bash, PowerShell, cmd.exe ...) with the current working directory inside the `net7.0` folder.
+
 _(If you **Shift**+Right click into the folder in Explorer, not clicking any files, you should get the option "Open PowerShell window here")_
 
 Run:
