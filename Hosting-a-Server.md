@@ -37,11 +37,9 @@ sudo apt-get install dotnet-sdk-8.0
 
 ## Running server Release builds 📂 
 
-⚠️ Make sure you've installed the correct .NET runtime as detailed in the [Prerequisites 📓](#prerequisites) section!
+⚠️ Make sure you've installed the correct **.NET runtime** as detailed in the [Prerequisites 📓](#prerequisites) section!
 
 You can download the latest server build on the [Releases page](/0x0ade/CelesteNet/releases). Simply check the latest (top-most) entry there and scroll to the last section where it says **🔽 Assets** and download the attached zip file.
-
-_(You can also build the server yourself from the git repo, as detailed in later section of this page.)_
 
 Extract the server files to a suitable location.
 
@@ -98,7 +96,7 @@ TODO 🐈‍⬛
 
 ## Building and running from repo :octocat: 
 
-⚠️ Make sure you've installed the correct .NET **SDK** (not just runtime) as detailed in the [Prerequisites 📓](#prerequisites) section!
+⚠️ Make sure you've installed the correct **.NET SDK** (not just runtime) as detailed in the [Prerequisites 📓](#prerequisites) section!
 
 The server, just like the Client mod can be built referencing Celeste & Everest's assemblies, this used to be the only way, usually by cloning the repo in your Celeste Mods folder.
 
