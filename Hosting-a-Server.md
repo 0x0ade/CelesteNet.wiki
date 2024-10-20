@@ -86,7 +86,7 @@ Either way after a short while you should see the log output slow down around th
 (10/21/2024 00:59:46) [CRI] [main] Ready
 ```
 
-You should now be able to connect to your server from Celeste e.g. by toggling **Connect to local server** or running `con localhost` in the game's debug console. There should be logging activity on the server console output from your connection attempts.
+You should now be able to connect to your server from Celeste e.g. by toggling the **CelesteNet** mod option **Connect to local server** or running `con localhost` in the game's debug console. There should be logging activity on the server console output from your connection attempts.
 
 
 
