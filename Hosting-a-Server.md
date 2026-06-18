@@ -1,9 +1,9 @@
 ## Prerequisites 📓 
 <a name="prerequisites"></a>
 
-To **run** the server, you will need to install the **.NET 7.0 runtime** on your machine.
+To **run** the server, you will need to install the **.NET 7.0 runtime** or newer on your machine.
 
-(Optionally) To **build** the server, you will the **.NET 7.0 SDK** or newer, and the .NET runtime 7.0 on your machine.
+(Optionally) To **build** the server, you will the **.NET 7.0 SDK** or newer on your machine as well.
 
 [Microsoft .NET documentation > How to install](https://learn.microsoft.com/en-us/dotnet/core/install/)
 
@@ -21,9 +21,9 @@ On Linux at this time it looks like
     - **Ubuntu**
     - **Fedora**
     - **RHEL** & **CentOS Stream**
- - **Ubuntu** e.g. has `dotnet-runtime-7.0` & `dotnet-sdk-7.0` in 22.04LTS but **not** in 24.04LTS anymore.
-Building server seems to work fine on SDK 8.0, running with runtime 8.0 hasn't been tested atm.
- - for **Debian 12**, Microsoft have a `.deb` with the sources list & signing key etc. for their repos:
+ - **Ubuntu** e.g. has `dotnet-runtime-8.0` & `dotnet-sdk-8.0` in 24.04LTS or you should be able to run it with `10.0` in 26.04LTS as well.<br>
+https://pkgs.org/download/dotnet-sdk-8.0 / https://pkgs.org/download/dotnet-sdk-10.0
+ - for **Debian 13** (or 12), Microsoft have a `.deb` with the sources list & signing key etc. for their repos:
 ```sh
 wget https://packages.microsoft.com/config/debian/12/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
 sudo dpkg -i packages-microsoft-prod.deb
@@ -118,8 +118,11 @@ The only difference is that msbuild will tell you that it failed to build the Ce
 
 If the Server built fine, you should be able to do the following:
 ```
-cd CelesteNet.Server/bin/Release/net7.0/
+cd CelesteNet.Server/bin/Release/net8.0/
 dotnet ./CelesteNet.Server.dll
 ```
 
 Refer back to [Connecting to server](#connecting-to-server), or [Troubleshooting](#troubleshooting) if something failed.
+
+---
+PS: While editing this it's occurred to me that I put in so many emoji that this is starting to look AI generated... I still have never really interacted with an AI, nor do I ever intend to generate text with them and their em-dashery. I just wanted to throw emoji at this thing. /shrug
